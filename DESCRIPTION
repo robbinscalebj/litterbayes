@@ -1,12 +1,44 @@
 Package: litterbayes
-Title: Bayesian Nonlinear Modeling of Litter Decomposition with 'brms'
+Title: Bayesian Nonlinear Modeling of Litter Decomposition
 Version: 0.0.0.9000
 Authors@R: 
     person("Caleb", "Robbins", , "Caleb_Robbins@baylor.edu", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+Description: Fits analytical mass-loss models (single and double negative
+    exponential, Weibull, parallel Olson-Weibull, asymptotic) to litter
+    decomposition time series with 'brms', using weakly informative priors
+    synthesized from published series. Also fits paired fine and coarse mesh
+    bags (fragmentation) and Tea Bag Index data. Derived quantities such as
+    half-life, apparent and average decay rates, and mean residence time are
+    returned per posterior draw, so their uncertainty carries into second-stage
+    analyses.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.0.0
-URL: https://github.com/robbinscalebj/litterbayes
+URL: https://github.com/robbinscalebj/litterbayes, https://robbinscalebj.github.io/litterbayes/
 BugReports: https://github.com/robbinscalebj/litterbayes/issues
+Depends: R (>= 4.1.0)
+Imports:
+    brms (>= 2.21.0),
+    cli (>= 3.4.0),
+    dplyr (>= 1.1.0),
+    ggplot2,
+    loo,
+    posterior,
+    purrr (>= 1.0.0),
+    rlang (>= 1.0.0),
+    stats,
+    tibble,
+    tidyr,
+    tools,
+    utils
+Suggests:
+    knitr,
+    priorsense (>= 1.0.0),
+    rmarkdown,
+    stanli (>= 0.25.0),
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Additional_repositories: https://seantalts.r-universe.dev
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
+RoxygenNote: 7.3.1
