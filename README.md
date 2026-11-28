@@ -8,7 +8,7 @@ output: github_document
 
 # litterbayes
 
-*This package is currently in development! If you would like to test or contribute, please message Caleb and/or generate an (Issue)[https://github.com/robbinscalebj/litterbayes/issues].*
+*This package is currently in development! If you would like to test or contribute, please message Caleb and/or generate an [Issue](https://github.com/robbinscalebj/litterbayes/issues).*
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/robbinscalebj/litterbayes/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/robbinscalebj/litterbayes/actions/workflows/R-CMD-check.yaml)
