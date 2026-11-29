@@ -84,9 +84,10 @@ lb_prior_draws <- function(form, priors = lb_default_priors(form), n = 1000, day
 #' lb_simulate("weibull", days = c(7, 14, 28, 56, 112, 224), n_series = 5)
 #' }
 lb_simulate <- function(form, days, priors = lb_default_priors(form), n_series = 10,
-                        bags_per_date = 3, backend = getOption("brms.backend", "rstan")) {
+                        bags_per_date = 3, backend = getOption("brms.backend", "rstan"),
+                        n = 1000) {
   form <- as_lb_form(form)
-  prior_fit <- fit_prior_only(form, priors, n_series, backend)
+  prior_fit <- fit_prior_only(form, priors, n, backend)
   bags <- tidyr::expand_grid(!!!form$needs, days = days, bag = seq_len(bags_per_date)) |>
     add_indicator(form)
   masses <- brms::posterior_predict(prior_fit, newdata = bags)
