@@ -19,7 +19,7 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/robbinscalebj/litterbayes/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/robbinscalebj/litterbayes/actions/workflows/R-CMD-check.yaml)
-[![Codecov test coverage](https://codecov.io/gh/robbinscalebj/litterbayes/graph/badge.svg)](https://app.codecov.io/gh/robbinscalebj/litterbayes)
+
 <!-- badges: end -->
 
 Litterbayes allows users to fit Bayesian models of litter mass loss that enable proper uncertainty propagation to model-derived quantities. Default priors on parameters are weakly informed by the breadth of litter decomposition research.
