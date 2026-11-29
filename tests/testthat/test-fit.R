@@ -1,6 +1,10 @@
 test_that("closed and numeric derived quantities agree on a fit", {
   skip_on_cran()
   skip_if_not_installed("stanli")
+  skip_if_not(
+    supports_stanli(),
+    "Installed brms does not support the stanli backend."
+  )
   bags <- data.frame(
     days = c(0, 0, 0, rep(c(3, 7, 14, 28, 56, 112), each = 2)),
     initial_mass = 1,
@@ -24,6 +28,10 @@ test_that("closed and numeric derived quantities agree on a fit", {
 test_that("the prior sensitivity check adds one flag column and the full table", {
   skip_on_cran()
   skip_if_not_installed("stanli")
+  skip_if_not(
+    supports_stanli(),
+    "Installed brms does not support the stanli backend."
+  )
   skip_if_not_installed("priorsense")
   bags <- data.frame(days = rep(c(3, 7, 14, 28, 56, 112), each = 2), initial_mass = 1,
                      mass = c(0.93, 0.95, 0.86, 0.88, 0.79, 0.76, 0.62, 0.60, 0.41, 0.44, 0.20, 0.18))

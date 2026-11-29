@@ -41,6 +41,18 @@
 lb_fit <- function(data, form, priors = lb_default_priors(form), family = "gaussian",
                    handling_bags = FALSE, sigma = "constant",
                    backend = getOption("brms.backend", "rstan"), ...) {
+
+  if (backend == "stanli" && !supports_stanli()) {
+    stop(
+      paste(
+        "backend = 'stanli' requires a version of brms with stanli support.",
+        "Install development brms with:",
+        "remotes::install_github('paul-buerkner/brms')"
+      ),
+      call. = FALSE
+    )
+  }
+
   form <- as_lb_form(form)
   family <- rlang::arg_match(family, c("gaussian", "lognormal"))
   sigma <- rlang::arg_match(sigma, c("split", "constant"))
@@ -109,4 +121,10 @@ compiled_template <- function(formula, data, prior, sample_prior, form) {
   saveRDS(template, unfinished)
   file.rename(unfinished, path)
   template
+}
+
+# Check if current brms install supports stanli
+supports_stanli <- function() {
+  backend_choices <- getFromNamespace("backend_choices", "brms")
+  "stanli" %in% backend_choices()
 }
