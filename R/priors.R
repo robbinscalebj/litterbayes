@@ -73,6 +73,7 @@ lb_prior_draws <- function(form, priors = lb_default_priors(form), n = 1000, day
 #' @param days Retrieval days.
 #' @param n_series Number of series.
 #' @param bags_per_date Bags retrieved on each day.
+#' @param n Number of draws.
 #' @return A tibble with `series`, `days`, `bag`, the group column for paired
 #'   forms, `initial_mass` (1) and `mass` (a proportion of starting mass), and
 #'   the true parameter values for each series. One series can be passed to

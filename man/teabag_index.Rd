@@ -36,11 +36,11 @@ uniform decomposition data across ecosystems. \emph{Methods in Ecology and
 Evolution}, 4(11), 1070-1075.
 }
 \seealso{
-Other derived quantities: 
-\code{\link{k_apparent}()},
-\code{\link{k_average}()},
-\code{\link{mean_residence_time}()},
-\code{\link{predict_mass}()},
-\code{\link{time_to_massfraction}()}
+Other derived quantities:
+\code{\link[=k_apparent]{k_apparent()}},
+\code{\link[=k_average]{k_average()}},
+\code{\link[=mean_residence_time]{mean_residence_time()}},
+\code{\link[=predict_mass]{predict_mass()}},
+\code{\link[=time_to_massfraction]{time_to_massfraction()}}
 }
 \concept{derived quantities}

@@ -125,6 +125,6 @@ compiled_template <- function(formula, data, prior, sample_prior, form) {
 
 # Check if current brms install supports stanli
 supports_stanli <- function() {
-  backend_choices <- getFromNamespace("backend_choices", "brms")
+  backend_choices <- utils::getFromNamespace("backend_choices", "brms")
   "stanli" %in% backend_choices()
 }

@@ -33,9 +33,9 @@ Lecerf, A. (2017). Methods for estimating the effect of
 litterbag mesh size on decomposition. \emph{Ecological Modelling}, 362, 65-68.
 }
 \seealso{
-Other fragmentation: 
-\code{\link{cumulative_fragmentation}()},
-\code{\link{fragmentation_rate}()},
-\code{\link{max_fragmentation_rate}()}
+Other fragmentation:
+\code{\link[=cumulative_fragmentation]{cumulative_fragmentation()}},
+\code{\link[=fragmentation_rate]{fragmentation_rate()}},
+\code{\link[=max_fragmentation_rate]{max_fragmentation_rate()}}
 }
 \concept{fragmentation}

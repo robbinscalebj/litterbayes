@@ -35,7 +35,7 @@ A tibble with \code{draw}, the group column for paired forms, \code{days},
 The instantaneous decay rate, per day:
 \deqn{k_\mathrm{app}(t) = -\frac{d \ln M(t)}{dt} = -\frac{M'(t)}{M(t)}}
 With \code{method = "closed"}, \eqn{M'(t)} is the exact derivative of the form's
-expression, from \code{\link[stats:deriv]{stats::D()}}. With \code{"numeric"}, it is a central difference
+expression, from \code{\link[stats:D]{stats::D()}}. With \code{"numeric"}, it is a central difference
 with a step of \eqn{10^{-4}} days.
 }
 \details{
@@ -44,11 +44,11 @@ mass has fallen to that fraction: each draw is then evaluated at its own
 \eqn{t_x}, where \eqn{M(t_x) = x} (see \code{\link[=time_to_massfraction]{time_to_massfraction()}}).
 }
 \seealso{
-Other derived quantities: 
-\code{\link{k_average}()},
-\code{\link{mean_residence_time}()},
-\code{\link{predict_mass}()},
-\code{\link{teabag_index}()},
-\code{\link{time_to_massfraction}()}
+Other derived quantities:
+\code{\link[=k_average]{k_average()}},
+\code{\link[=mean_residence_time]{mean_residence_time()}},
+\code{\link[=predict_mass]{predict_mass()}},
+\code{\link[=teabag_index]{teabag_index()}},
+\code{\link[=time_to_massfraction]{time_to_massfraction()}}
 }
 \concept{derived quantities}

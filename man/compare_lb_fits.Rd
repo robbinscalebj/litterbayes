@@ -21,11 +21,11 @@ observations).
 }
 \description{
 Refits each model once per left-out bag (\code{by = "bag"}, exact leave-one-out)
-or per left-out retrieval date (\code{by = "date"}), with \code{\link[brms:kfold.brmsfit]{brms::kfold()}}, and
+or per left-out retrieval date (\code{by = "date"}), with \code{\link[brms:kfold]{brms::kfold()}}, and
 compares their expected log predictive density (elpd) with
 \code{\link[loo:loo_compare]{loo::loo_compare()}}. The refits are exact, not the importance-sampling
 approximation of \code{loo()}. \code{weight} holds stacking weights (Yao et al. 2018),
-for \code{\link[=average_over_forms]{average_over_forms()}} or \code{\link[brms:pp_average.brmsfit]{brms::pp_average()}}.
+for \code{\link[=average_over_forms]{average_over_forms()}} or \code{\link[brms:pp_average]{brms::pp_average()}}.
 }
 \references{
 Sivula, T., Magnusson, M., Matamoros, A. A., & Vehtari, A.
@@ -37,7 +37,7 @@ average Bayesian predictive distributions. \emph{Bayesian Analysis}, 13(3),
 917-1007.
 }
 \seealso{
-Other model comparison: 
-\code{\link{average_over_forms}()}
+Other model comparison:
+\code{\link[=average_over_forms]{average_over_forms()}}
 }
 \concept{model comparison}

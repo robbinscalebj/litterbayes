@@ -34,7 +34,9 @@ export(plot_priors)
 export(predict_mass)
 export(teabag_index)
 export(time_to_massfraction)
-importFrom(rlang,"%||%")
-importFrom(rlang,":=")
-importFrom(rlang,.data)
-importFrom(rlang,.env)
+importFrom(rlang,
+  "%||%",
+  ":=",
+  .data,
+  .env
+)

@@ -33,10 +33,10 @@ Kallioinen, N., Paananen, T., Bürkner, P.-C., & Vehtari, A.
 power-scaling. \emph{Statistics and Computing}, 34, 57.
 }
 \seealso{
-Other fitting: 
-\code{\link{lb_cache_dir}()},
-\code{\link{lb_check_data}()},
-\code{\link{lb_fit}()},
-\code{\link{parameter_posteriors}()}
+Other fitting:
+\code{\link[=lb_cache_dir]{lb_cache_dir()}},
+\code{\link[=lb_check_data]{lb_check_data()}},
+\code{\link[=lb_fit]{lb_fit()}},
+\code{\link[=parameter_posteriors]{parameter_posteriors()}}
 }
 \concept{fitting}

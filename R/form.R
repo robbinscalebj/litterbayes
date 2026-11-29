@@ -86,36 +86,6 @@ lb_forms <- function() {
     purrr::list_rbind()
 }
 
-#' Evaluate a mass-loss curve
-#'
-#' Proportional mass remaining for given parameter values, e.g. for simulation
-#' or checking priors. Inputs follow tidyverse recycling rules: each must have
-#' length 1 or the common length.
-#'
-#' @param form An `lb_form` or a form id from [lb_forms()].
-#' @param time Time, in the units the parameters assume (days for the default
-#'   priors).
-#' @param ... <[`dynamic-dots`][rlang::dyn-dots]> Named parameter values, plus
-#'   any columns in the form's `needs`. Splice a list with `!!!`.
-#' @return Numeric vector of proportional mass remaining.
-#' @family forms
-#' @export
-#' @examples
-#' lb_curve("1exp", time = c(0, 30, 60), k = 0.02)
-#' pars <- list(k = 0.02)
-#' lb_curve("1exp", time = 0:5, !!!pars)
-lb_curve <- function(form, time, ...) {
-  form <- as_lb_form(form)
-  if (form$status != "ready") {
-    cli::cli_abort("Form {.val {form$id}} is {form$status} and can't be evaluated yet.")
-  }
-  args <- rlang::list2(time = time, ...)
-  missing <- setdiff(c(form$pars, form$needs), names(args))
-  if (length(missing)) {
-    cli::cli_abort("Supply {.arg {missing}} for form {.val {form$id}}.")
-  }
-  eval_form(form$expr, args)
-}
 
 #' @export
 print.lb_form <- function(x, ...) {

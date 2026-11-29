@@ -22,7 +22,7 @@ the series' mean starting mass, and each bag's mass is rescaled to that
 starting mass.
 }
 \seealso{
-Other plots: 
-\code{\link{plot_priors}()}
+Other plots:
+\code{\link[=plot_priors]{plot_priors()}}
 }
 \concept{plots}

@@ -34,11 +34,11 @@ All derived-quantity functions return one row per posterior draw (and per
 group, for paired forms, and per requested input).
 }
 \seealso{
-Other derived quantities: 
-\code{\link{k_apparent}()},
-\code{\link{k_average}()},
-\code{\link{mean_residence_time}()},
-\code{\link{teabag_index}()},
-\code{\link{time_to_massfraction}()}
+Other derived quantities:
+\code{\link[=k_apparent]{k_apparent()}},
+\code{\link[=k_average]{k_average()}},
+\code{\link[=mean_residence_time]{mean_residence_time()}},
+\code{\link[=teabag_index]{teabag_index()}},
+\code{\link[=time_to_massfraction]{time_to_massfraction()}}
 }
 \concept{derived quantities}

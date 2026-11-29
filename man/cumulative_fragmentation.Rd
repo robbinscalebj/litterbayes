@@ -33,9 +33,9 @@ computed with \code{\link[stats:integrate]{stats::integrate()}}.
 }
 }
 \seealso{
-Other fragmentation: 
-\code{\link{fragmentation_rate}()},
-\code{\link{lecerf_lambda}()},
-\code{\link{max_fragmentation_rate}()}
+Other fragmentation:
+\code{\link[=fragmentation_rate]{fragmentation_rate()}},
+\code{\link[=lecerf_lambda]{lecerf_lambda()}},
+\code{\link[=max_fragmentation_rate]{max_fragmentation_rate()}}
 }
 \concept{fragmentation}

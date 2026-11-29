@@ -28,11 +28,11 @@ with \code{\link[stats:integrate]{stats::integrate()}}. Forms whose mass levels 
 (\code{\link[=form_asym]{form_asym()}}, \code{\link[=form_tbi]{form_tbi()}}) have an infinite residence time.
 }
 \seealso{
-Other derived quantities: 
-\code{\link{k_apparent}()},
-\code{\link{k_average}()},
-\code{\link{predict_mass}()},
-\code{\link{teabag_index}()},
-\code{\link{time_to_massfraction}()}
+Other derived quantities:
+\code{\link[=k_apparent]{k_apparent()}},
+\code{\link[=k_average]{k_average()}},
+\code{\link[=predict_mass]{predict_mass()}},
+\code{\link[=teabag_index]{teabag_index()}},
+\code{\link[=time_to_massfraction]{time_to_massfraction()}}
 }
 \concept{derived quantities}

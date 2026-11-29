@@ -65,10 +65,10 @@ time_to_massfraction(fit, massfraction = 0.5)
 }
 }
 \seealso{
-Other fitting: 
-\code{\link{check_lb_fit}()},
-\code{\link{lb_cache_dir}()},
-\code{\link{lb_check_data}()},
-\code{\link{parameter_posteriors}()}
+Other fitting:
+\code{\link[=check_lb_fit]{check_lb_fit()}},
+\code{\link[=lb_cache_dir]{lb_cache_dir()}},
+\code{\link[=lb_check_data]{lb_check_data()}},
+\code{\link[=parameter_posteriors]{parameter_posteriors()}}
 }
 \concept{fitting}

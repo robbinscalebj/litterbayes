@@ -39,11 +39,11 @@ above it) get \code{NA}. \code{extrapolated} marks draws whose \eqn{t_x} lies be
 the last retrieval.
 }
 \seealso{
-Other derived quantities: 
-\code{\link{k_apparent}()},
-\code{\link{k_average}()},
-\code{\link{mean_residence_time}()},
-\code{\link{predict_mass}()},
-\code{\link{teabag_index}()}
+Other derived quantities:
+\code{\link[=k_apparent]{k_apparent()}},
+\code{\link[=k_average]{k_average()}},
+\code{\link[=mean_residence_time]{mean_residence_time()}},
+\code{\link[=predict_mass]{predict_mass()}},
+\code{\link[=teabag_index]{teabag_index()}}
 }
 \concept{derived quantities}

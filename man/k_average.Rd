@@ -26,11 +26,11 @@ e.g. \code{k_average(fit, from = 7, to = 150)}. It needs no closed or numeric
 method: the formula is exact for every form.
 }
 \seealso{
-Other derived quantities: 
-\code{\link{k_apparent}()},
-\code{\link{mean_residence_time}()},
-\code{\link{predict_mass}()},
-\code{\link{teabag_index}()},
-\code{\link{time_to_massfraction}()}
+Other derived quantities:
+\code{\link[=k_apparent]{k_apparent()}},
+\code{\link[=mean_residence_time]{mean_residence_time()}},
+\code{\link[=predict_mass]{predict_mass()}},
+\code{\link[=teabag_index]{teabag_index()}},
+\code{\link[=time_to_massfraction]{time_to_massfraction()}}
 }
 \concept{derived quantities}

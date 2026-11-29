@@ -30,14 +30,14 @@ lb_predict_form(form_pow_frag(), days = 60, coarse = c(0, 1),
                 r = 0.15, k1 = 1, alpha = 0.9, beta = 150, delta = 0.5, kappa = 2, theta = 120)
 }
 \seealso{
-Other forms: 
-\code{\link{form_1exp}()},
-\code{\link{form_2exp}()},
-\code{\link{form_asym}()},
-\code{\link{form_pow}()},
-\code{\link{form_tbi}()},
-\code{\link{form_weibull}()},
-\code{\link{lb_forms}()},
-\code{\link{lb_predict_form}()}
+Other forms:
+\code{\link[=form_1exp]{form_1exp()}},
+\code{\link[=form_2exp]{form_2exp()}},
+\code{\link[=form_asym]{form_asym()}},
+\code{\link[=form_pow]{form_pow()}},
+\code{\link[=form_tbi]{form_tbi()}},
+\code{\link[=form_weibull]{form_weibull()}},
+\code{\link[=lb_forms]{lb_forms()}},
+\code{\link[=lb_predict_form]{lb_predict_form()}}
 }
 \concept{forms}

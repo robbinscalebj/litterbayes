@@ -22,14 +22,14 @@ time to a mass fraction has no closed form.
 lb_predict_form(form_pow(), days = c(0, 3, 60), r = 0.15, k1 = 1, alpha = 0.9, beta = 150)
 }
 \seealso{
-Other forms: 
-\code{\link{form_1exp}()},
-\code{\link{form_2exp}()},
-\code{\link{form_asym}()},
-\code{\link{form_pow_frag}()},
-\code{\link{form_tbi}()},
-\code{\link{form_weibull}()},
-\code{\link{lb_forms}()},
-\code{\link{lb_predict_form}()}
+Other forms:
+\code{\link[=form_1exp]{form_1exp()}},
+\code{\link[=form_2exp]{form_2exp()}},
+\code{\link[=form_asym]{form_asym()}},
+\code{\link[=form_pow_frag]{form_pow_frag()}},
+\code{\link[=form_tbi]{form_tbi()}},
+\code{\link[=form_weibull]{form_weibull()}},
+\code{\link[=lb_forms]{lb_forms()}},
+\code{\link[=lb_predict_form]{lb_predict_form()}}
 }
 \concept{forms}

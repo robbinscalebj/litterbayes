@@ -22,10 +22,10 @@ One row per posterior draw, with parameters under their own names (\code{k},
 \code{alpha}, \code{m0}, ...) instead of brms's (\code{b_k_Intercept}).
 }
 \seealso{
-Other fitting: 
-\code{\link{check_lb_fit}()},
-\code{\link{lb_cache_dir}()},
-\code{\link{lb_check_data}()},
-\code{\link{lb_fit}()}
+Other fitting:
+\code{\link[=check_lb_fit]{check_lb_fit()}},
+\code{\link[=lb_cache_dir]{lb_cache_dir()}},
+\code{\link[=lb_check_data]{lb_check_data()}},
+\code{\link[=lb_fit]{lb_fit()}}
 }
 \concept{fitting}

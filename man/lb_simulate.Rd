@@ -10,7 +10,8 @@ lb_simulate(
   priors = lb_default_priors(form),
   n_series = 10,
   bags_per_date = 3,
-  backend = getOption("brms.backend", "rstan")
+  backend = getOption("brms.backend", "rstan"),
+  n = 1000
 )
 }
 \arguments{
@@ -28,6 +29,8 @@ lb_simulate(
 With rstan, each model structure is compiled once per machine and reused
 (see \code{\link[=lb_cache_dir]{lb_cache_dir()}}); stanli needs no compilation. Set
 \code{options(brms.backend = "stanli")} to use it everywhere.}
+
+\item{n}{Number of draws.}
 }
 \value{
 A tibble with \code{series}, \code{days}, \code{bag}, the group column for paired
@@ -45,9 +48,9 @@ lb_simulate("weibull", days = c(7, 14, 28, 56, 112, 224), n_series = 5)
 }
 }
 \seealso{
-Other priors: 
-\code{\link{lb_default_priors}()},
-\code{\link{lb_handling_priors}()},
-\code{\link{lb_prior_draws}()}
+Other priors:
+\code{\link[=lb_default_priors]{lb_default_priors()}},
+\code{\link[=lb_handling_priors]{lb_handling_priors()}},
+\code{\link[=lb_prior_draws]{lb_prior_draws()}}
 }
 \concept{priors}

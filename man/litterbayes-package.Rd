@@ -6,6 +6,8 @@
 \alias{litterbayes-package}
 \title{litterbayes: Bayesian Nonlinear Modeling of Litter Decomposition}
 \description{
+\if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+
 Fits analytical mass-loss models (single and double negative exponential, Weibull, parallel Olson-Weibull, asymptotic) to litter decomposition time series with 'brms', using weakly informative priors synthesized from published series. Also fits paired fine and coarse mesh bags (fragmentation) and Tea Bag Index data. Derived quantities such as half-life, apparent and average decay rates, and mean residence time are returned per posterior draw, so their uncertainty carries into second-stage analyses.
 }
 \seealso{
@@ -19,6 +21,11 @@ Useful links:
 }
 \author{
 \strong{Maintainer}: Caleb Robbins \email{Caleb_Robbins@baylor.edu}
+
+Authors:
+\itemize{
+  \item Caleb Robbins \email{Caleb_Robbins@baylor.edu}
+}
 
 }
 \keyword{internal}

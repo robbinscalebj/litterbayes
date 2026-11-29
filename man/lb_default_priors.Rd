@@ -38,9 +38,9 @@ lb_default_priors("1exp") |>
   dplyr::mutate(prior = dplyr::if_else(par == "k", "lognormal(-5, 0.5)", prior))
 }
 \seealso{
-Other priors: 
-\code{\link{lb_handling_priors}()},
-\code{\link{lb_prior_draws}()},
-\code{\link{lb_simulate}()}
+Other priors:
+\code{\link[=lb_handling_priors]{lb_handling_priors()}},
+\code{\link[=lb_prior_draws]{lb_prior_draws()}},
+\code{\link[=lb_simulate]{lb_simulate()}}
 }
 \concept{priors}

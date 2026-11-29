@@ -19,10 +19,10 @@ The inputs' rows for the kept draws, with a \code{form} column.
 \description{
 Pools one derived quantity (e.g. half-life) computed from several forms,
 taking from each form a share of its draws equal to its weight, as
-\code{\link[brms:posterior_average.brmsfit]{brms::posterior_average()}} does for parameters.
+\code{\link[brms:posterior_average]{brms::posterior_average()}} does for parameters.
 }
 \seealso{
-Other model comparison: 
-\code{\link{compare_lb_fits}()}
+Other model comparison:
+\code{\link[=compare_lb_fits]{compare_lb_fits()}}
 }
 \concept{model comparison}

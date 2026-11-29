@@ -26,14 +26,14 @@ lb_predict_form("1exp", days = c(0, 30, 60), k = 0.02)
 lb_predict_form("weibull", days = 0:5, alpha = 0.8, beta = 120)
 }
 \seealso{
-Other forms: 
-\code{\link{form_1exp}()},
-\code{\link{form_2exp}()},
-\code{\link{form_asym}()},
-\code{\link{form_pow}()},
-\code{\link{form_pow_frag}()},
-\code{\link{form_tbi}()},
-\code{\link{form_weibull}()},
-\code{\link{lb_forms}()}
+Other forms:
+\code{\link[=form_1exp]{form_1exp()}},
+\code{\link[=form_2exp]{form_2exp()}},
+\code{\link[=form_asym]{form_asym()}},
+\code{\link[=form_pow]{form_pow()}},
+\code{\link[=form_pow_frag]{form_pow_frag()}},
+\code{\link[=form_tbi]{form_tbi()}},
+\code{\link[=form_weibull]{form_weibull()}},
+\code{\link[=lb_forms]{lb_forms()}}
 }
 \concept{forms}

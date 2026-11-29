@@ -27,9 +27,9 @@ which is day 0 when \eqn{\kappa = 1}. With \code{"numeric"} it is found with
 the rate there is a central difference.
 }
 \seealso{
-Other fragmentation: 
-\code{\link{cumulative_fragmentation}()},
-\code{\link{fragmentation_rate}()},
-\code{\link{lecerf_lambda}()}
+Other fragmentation:
+\code{\link[=cumulative_fragmentation]{cumulative_fragmentation()}},
+\code{\link[=fragmentation_rate]{fragmentation_rate()}},
+\code{\link[=lecerf_lambda]{lecerf_lambda()}}
 }
 \concept{fragmentation}

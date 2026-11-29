@@ -42,9 +42,9 @@ lb_prior_draws("1exp", n = 100, days = c(0, 30, 90, 365))
 }
 }
 \seealso{
-Other priors: 
-\code{\link{lb_default_priors}()},
-\code{\link{lb_handling_priors}()},
-\code{\link{lb_simulate}()}
+Other priors:
+\code{\link[=lb_default_priors]{lb_default_priors()}},
+\code{\link[=lb_handling_priors]{lb_handling_priors()}},
+\code{\link[=lb_simulate]{lb_simulate()}}
 }
 \concept{priors}

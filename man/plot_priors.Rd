@@ -34,7 +34,7 @@ Mass-loss curves drawn from the priors, to see what a set of priors implies
 before fitting (see \code{\link[=lb_prior_draws]{lb_prior_draws()}}).
 }
 \seealso{
-Other plots: 
-\code{\link{plot_lb_fit}()}
+Other plots:
+\code{\link[=plot_lb_fit]{plot_lb_fit()}}
 }
 \concept{plots}

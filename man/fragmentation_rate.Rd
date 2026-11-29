@@ -40,13 +40,13 @@ instantaneous rate is
 and the average rate from day \eqn{t_1} to \eqn{t_2} is
 \deqn{\frac{H(t_2) - H(t_1)}{t_2 - t_1}}
 With \code{method = "closed"}, \eqn{H'(t)} is the exact derivative from
-\code{\link[stats:deriv]{stats::D()}}; with \code{"numeric"}, a central difference with a step of
+\code{\link[stats:D]{stats::D()}}; with \code{"numeric"}, a central difference with a step of
 \eqn{10^{-4}} days. The average needs no method.
 }
 \seealso{
-Other fragmentation: 
-\code{\link{cumulative_fragmentation}()},
-\code{\link{lecerf_lambda}()},
-\code{\link{max_fragmentation_rate}()}
+Other fragmentation:
+\code{\link[=cumulative_fragmentation]{cumulative_fragmentation()}},
+\code{\link[=lecerf_lambda]{lecerf_lambda()}},
+\code{\link[=max_fragmentation_rate]{max_fragmentation_rate()}}
 }
 \concept{fragmentation}

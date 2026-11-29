@@ -80,10 +80,10 @@ bags <- data.frame(
 lb_check_data(bags, "1exp", handling_bags = TRUE)
 }
 \seealso{
-Other fitting: 
-\code{\link{check_lb_fit}()},
-\code{\link{lb_cache_dir}()},
-\code{\link{lb_fit}()},
-\code{\link{parameter_posteriors}()}
+Other fitting:
+\code{\link[=check_lb_fit]{check_lb_fit()}},
+\code{\link[=lb_cache_dir]{lb_cache_dir()}},
+\code{\link[=lb_fit]{lb_fit()}},
+\code{\link[=parameter_posteriors]{parameter_posteriors()}}
 }
 \concept{fitting}

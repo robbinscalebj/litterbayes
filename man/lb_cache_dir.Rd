@@ -20,10 +20,10 @@ prior distributions) is compiled once and saved here; later fits reuse it.
 rstan.
 }
 \seealso{
-Other fitting: 
-\code{\link{check_lb_fit}()},
-\code{\link{lb_check_data}()},
-\code{\link{lb_fit}()},
-\code{\link{parameter_posteriors}()}
+Other fitting:
+\code{\link[=check_lb_fit]{check_lb_fit()}},
+\code{\link[=lb_check_data]{lb_check_data()}},
+\code{\link[=lb_fit]{lb_fit()}},
+\code{\link[=parameter_posteriors]{parameter_posteriors()}}
 }
 \concept{fitting}

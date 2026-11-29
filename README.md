@@ -60,8 +60,8 @@ ggplot(weib_pred, aes(y = mass, x = days, color = alpha, linetype = beta))+
 ```
 
 <div class="figure">
-<img src="man/figures/README-weibull example-1.png" alt="plot of chunk weibull example" width="100%" />
-<p class="caption">plot of chunk weibull example</p>
+<img src="man/figures/README-weibull-example-1.png" alt="plot of chunk weibull-example" width="100%" />
+<p class="caption">plot of chunk weibull-example</p>
 </div>
 
 ``` r
@@ -72,8 +72,8 @@ ggplot(pow_pred, aes(y = mass, x = days, color = alpha, linetype = r))+
 ```
 
 <div class="figure">
-<img src="man/figures/README-weibull example-2.png" alt="plot of chunk weibull example" width="100%" />
-<p class="caption">plot of chunk weibull example</p>
+<img src="man/figures/README-weibull-example-2.png" alt="plot of chunk weibull-example" width="100%" />
+<p class="caption">plot of chunk weibull-example</p>
 </div>
 
 ## Generating prior predictions

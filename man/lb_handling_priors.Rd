@@ -14,7 +14,7 @@ is already a proportion of starting mass.}
 }
 \value{
 Prior rows for \code{m0} and \code{tau}, to replace the defaults with
-\code{\link[dplyr:rows]{dplyr::rows_update()}}.
+\code{\link[dplyr:rows_update]{dplyr::rows_update()}}.
 }
 \description{
 Summarizes a batch's handling bags into \code{m0} and \code{tau} prior rows, so series
@@ -33,9 +33,9 @@ lb_default_priors("pow") |>
   dplyr::rows_update(lb_handling_priors(after, before), by = "par")
 }
 \seealso{
-Other priors: 
-\code{\link{lb_default_priors}()},
-\code{\link{lb_prior_draws}()},
-\code{\link{lb_simulate}()}
+Other priors:
+\code{\link[=lb_default_priors]{lb_default_priors()}},
+\code{\link[=lb_prior_draws]{lb_prior_draws()}},
+\code{\link[=lb_simulate]{lb_simulate()}}
 }
 \concept{priors}
