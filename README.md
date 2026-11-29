@@ -6,7 +6,7 @@ output: github_document
 
 
 
-# litterbayes <img src="man/figures/logo.png" align="right" width="120" alt="litterbayes logo" />
+# litterbayes <img src="man/figures/logo.png" align="right" width="240" alt="litterbayes logo" />
 
 *This package is currently in development! If you would like to test or contribute, please message Caleb and/or generate an [Issue](https://github.com/robbinscalebj/litterbayes/issues).*
 
