@@ -48,7 +48,7 @@ for average_over_forms() or brms::pp_average()."><meta property="og:image" conte
 
     <div class="ref-description section level2">
     <p>Refits each model once per left-out bag (<code>by = "bag"</code>, exact leave-one-out)
-or per left-out retrieval date (<code>by = "date"</code>), with <code><a href="https://paulbuerkner.com/brms/reference/kfold.brmsfit.html" class="external-link">brms::kfold()</a></code>, and
+or per left-out retrieval date (<code>by = "date"</code>), with <code><a href="https://mc-stan.org/loo/reference/kfold-generic.html" class="external-link">brms::kfold()</a></code>, and
 compares their expected log predictive density (elpd) with
 <code><a href="https://mc-stan.org/loo/reference/loo_compare.html" class="external-link">loo::loo_compare()</a></code>. The refits are exact, not the importance-sampling
 approximation of <code>loo()</code>. <code>weight</code> holds stacking weights (Yao et al. 2018),

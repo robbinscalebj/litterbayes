@@ -64,10 +64,10 @@ ggplot(weib_pred, aes(y = mass, x = days, color = alpha, linetype = beta))+
   theme_bw()
 ```
 
-![plot of chunk weibull
-example](reference/figures/README-weibull%20example-1.png)
+![plot of chunk
+weibull-example](reference/figures/README-weibull-example-1.png)
 
-plot of chunk weibull example
+plot of chunk weibull-example
 
 ``` r
 
@@ -77,10 +77,10 @@ ggplot(pow_pred, aes(y = mass, x = days, color = alpha, linetype = r))+
   theme_bw()
 ```
 
-![plot of chunk weibull
-example](reference/figures/README-weibull%20example-2.png)
+![plot of chunk
+weibull-example](reference/figures/README-weibull-example-2.png)
 
-plot of chunk weibull example
+plot of chunk weibull-example
 
 ## Generating prior predictions
 
@@ -128,7 +128,7 @@ plot of chunk weibull example
 - [`lb_fit()`](https://robbinscalebj.github.io/litterbayes/reference/lb_fit.md)
   : Fit a mass-loss curve to one series
 - [`lb_forms()`](https://robbinscalebj.github.io/litterbayes/reference/lb_forms.md)
-  : Mass-loss forms
+  : List available model forms
 - [`lb_handling_priors()`](https://robbinscalebj.github.io/litterbayes/reference/lb_handling_priors.md)
   : Priors for initial mass and handling error from handling bags
 - [`lb_predict_form()`](https://robbinscalebj.github.io/litterbayes/reference/lb_predict_form.md)

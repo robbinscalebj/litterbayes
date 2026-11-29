@@ -12,7 +12,8 @@ lb_simulate(
   priors = lb_default_priors(form),
   n_series = 10,
   bags_per_date = 3,
-  backend = getOption("brms.backend", "rstan")
+  backend = getOption("brms.backend", "rstan"),
+  n = 1000
 )
 ```
 
@@ -49,6 +50,10 @@ lb_simulate(
   [`lb_cache_dir()`](https://robbinscalebj.github.io/litterbayes/reference/lb_cache_dir.md));
   stanli needs no compilation. Set `options(brms.backend = "stanli")` to
   use it everywhere.
+
+- n:
+
+  Number of draws.
 
 ## Value
 

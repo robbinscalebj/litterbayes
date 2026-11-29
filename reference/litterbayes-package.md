@@ -22,3 +22,7 @@ Useful links:
 ## Author
 
 **Maintainer**: Caleb Robbins <Caleb_Robbins@baylor.edu>
+
+Authors:
+
+- Caleb Robbins <Caleb_Robbins@baylor.edu>

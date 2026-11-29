@@ -2,7 +2,7 @@
 
 Refits each model once per left-out bag (`by = "bag"`, exact
 leave-one-out) or per left-out retrieval date (`by = "date"`), with
-[`brms::kfold()`](https://paulbuerkner.com/brms/reference/kfold.brmsfit.html),
+[`brms::kfold()`](https://mc-stan.org/loo/reference/kfold-generic.html),
 and compares their expected log predictive density (elpd) with
 [`loo::loo_compare()`](https://mc-stan.org/loo/reference/loo_compare.html).
 The refits are exact, not the importance-sampling approximation of

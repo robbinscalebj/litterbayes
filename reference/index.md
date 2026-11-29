@@ -40,7 +40,7 @@
 - [`lb_fit()`](https://robbinscalebj.github.io/litterbayes/reference/lb_fit.md)
   : Fit a mass-loss curve to one series
 - [`lb_forms()`](https://robbinscalebj.github.io/litterbayes/reference/lb_forms.md)
-  : Mass-loss forms
+  : List available model forms
 - [`lb_handling_priors()`](https://robbinscalebj.github.io/litterbayes/reference/lb_handling_priors.md)
   : Priors for initial mass and handling error from handling bags
 - [`lb_predict_form()`](https://robbinscalebj.github.io/litterbayes/reference/lb_predict_form.md)
